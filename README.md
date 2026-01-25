@@ -9,11 +9,15 @@
 
 # いま作っているもの
 
-- Conovel（参画）：[コード](https://github.com/Conovel) / プレビュー
+- PostgreSQLで学ぶSQL：[コード](https://github.com/ryo-i/sql-practice)
 - ビートルズDB（バックエンド）：[コード](https://github.com/ryo-i/beatles-db-backend/tree/main)
 - 大戦国・年表（リニューアル版）：[コード](https://github.com/ryo-i/dai-sengoku-nenpyo-full) / プレビュー
 
 # これまで作ったもの
+
+# 小説投稿サイト（React + Rails）
+
+- Conovel（参画）：[コード](https://github.com/Conovel) / プレビュー
 
 ## Ruby & Ryby on lails学習
 

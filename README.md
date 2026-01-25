@@ -15,7 +15,7 @@
 
 # これまで作ったもの
 
-# 小説投稿サイト（React + Rails）
+## 小説投稿サイト（React + Rails）
 
 - Conovel（参画）：[コード](https://github.com/Conovel) / プレビュー
 

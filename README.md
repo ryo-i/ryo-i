@@ -10,6 +10,7 @@
 # いま作っているもの
 
 - Next.js + NestJSスターターキット：[コード](https://github.com/ryo-i/next-nest-started) / [プレビュー](https://next-nest-started-beta.vercel.app/)
+- Next.js + Expo + NestJS スターターキット：[コード](https://github.com/ryo-i/next-expo-nest-started) 
 - PostgreSQLで学ぶSQL：[コード](https://github.com/ryo-i/sql-practice)
 - ビートルズDB-2（リニューアル版）：[コード](https://github.com/ryo-i/beatles-db-2)
 - 大戦国・年表（リニューアル版）：[コード](https://github.com/ryo-i/dai-sengoku-nenpyo-2) / プレビュー

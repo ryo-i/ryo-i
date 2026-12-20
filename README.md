@@ -19,6 +19,7 @@
 
 ## Ruby & Ryby on lails学習
 
+- PostgreSQLで学ぶSQL：[コード](https://github.com/ryo-i/sql-practice)
 - Railsチュートリアル Sampleアプリ： [コード](https://github.com/ryo-i/rails_sample_appp) / プレビュー
 - Railsチュートリアル Toyアプリ： [コード](https://github.com/ryo-i/rails_toy_appp) / プレビュー
 - Railsチュートリアル Helloアプリ (local版)： [コード](https://github.com/ryo-i/rails_hello_app) / プレビュー
@@ -57,7 +58,6 @@
 ## スターターキット
 - Next.js + NestJSスターターキット：[コード](https://github.com/ryo-i/next-nest-started) / [プレビュー](https://next-nest-started-beta.vercel.app/)
 - Next.js + Expo + NestJS スターターキット：[コード](https://github.com/ryo-i/next-expo-nest-started) / [プレビュー](https://next-expo-nest-started.vercel.app/)
-- PostgreSQLで学ぶSQL：[コード](https://github.com/ryo-i/sql-practice)
 * Nextアプリスターターキット: [コード](https://github.com/ryo-i/next-app-started) / [プレビュー](https://next-app-started.vercel.app/)
 * Reactアプリスターターキット: [コード](https://github.com/ryo-i/react-app-started) / [プレビュー](https://ryo-i.github.io/react-app-started/)
 * フロントエンド開発スターターキット: [コード](https://github.com/ryo-i/front-end-getting-sterted) / [プレビュー](https://ryo-i.github.io/front-end-getting-sterted/dest/)

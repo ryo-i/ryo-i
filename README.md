@@ -9,6 +9,9 @@
 
 # いま作っているもの
 
+* 三角関数しらべMath: [コード](https://github.com/ryo-i/sankaku-kansu-shirabe-math) / [プレビュー](https://sankaku-kansu-shirabe-math.vercel.app/)
+* シンセジェネレーター: [コード](https://github.com/ryo-i/synth-generator) / [プレビュー](https://synth-generator.vercel.app/)
+* コードプレイヤー: [コード](https://github.com/ryo-i/chord-player) / [プレビュー](https://chord-player.vercel.app)
 - 大戦国・年表（リニューアル版）：[コード](https://github.com/ryo-i/dai-sengoku-nenpyo-2) / プレビュー
 
 # これまで作ったもの

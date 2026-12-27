@@ -9,7 +9,6 @@
 
 # いま作っているもの
 
-* 三角関数しらべMath: [コード](https://github.com/ryo-i/sankaku-kansu-shirabe-math) / [プレビュー](https://sankaku-kansu-shirabe-math.vercel.app/)
 * シンセジェネレーター: [コード](https://github.com/ryo-i/synth-generator) / [プレビュー](https://synth-generator.vercel.app/)
 * コードプレイヤー: [コード](https://github.com/ryo-i/chord-player) / [プレビュー](https://chord-player.vercel.app)
 - 大戦国・年表（リニューアル版）：[コード](https://github.com/ryo-i/dai-sengoku-nenpyo-2) / プレビュー
@@ -33,9 +32,10 @@
 
 - Dodecahedron： [コード](https://github.com/ryo-i/next-three-js-test/blob/main/components/Inner_069.tsx) / [プレビュー](https://next-three-js-test.vercel.app/test/069)
 
-## Three.js学習
+## 2D/3Dコンテンツ学習
 
 - next-three-js-test: [コード](https://github.com/ryo-i/next-three-js-test) / [プレビュー](https://next-three-js-test.vercel.app/)
+- 三角関数しらべMath: [コード](https://github.com/ryo-i/sankaku-kansu-shirabe-math) / [プレビュー](https://sankaku-kansu-shirabe-math.vercel.app/)
 
 ## データ系アプリ
 

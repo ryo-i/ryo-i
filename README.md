@@ -15,19 +15,6 @@
 
 # これまで作ったもの
 
-## 小説投稿サイト（React + Rails）
-
-- Conovel（参画）：[コード](https://github.com/Conovel) / プレビュー
-
-## Ruby & Ryby on lails学習
-
-- PostgreSQLで学ぶSQL：[コード](https://github.com/ryo-i/sql-practice)
-- Railsチュートリアル Sampleアプリ： [コード](https://github.com/ryo-i/rails_sample_appp) / プレビュー
-- Railsチュートリアル Toyアプリ： [コード](https://github.com/ryo-i/rails_toy_appp) / プレビュー
-- Railsチュートリアル Helloアプリ (local版)： [コード](https://github.com/ryo-i/rails_hello_app) / プレビュー
-- Railsチュートリアル Helloアプリ (codespaces版)： [コード](https://github.com/ryo-i/hello_app) / プレビュー
-- 20分ではじめるRuby: [コード](https://github.com/ryo-i/get-started-with-ruby-in-20-minutes) / プレビュー
-
 ## ゲーム
 
 - Dodecahedron： [コード](https://github.com/ryo-i/next-three-js-test/blob/main/components/Inner_069.tsx) / [プレビュー](https://next-three-js-test.vercel.app/test/069)
@@ -65,6 +52,19 @@
 * Reactアプリスターターキット: [コード](https://github.com/ryo-i/react-app-started) / [プレビュー](https://ryo-i.github.io/react-app-started/)
 * フロントエンド開発スターターキット: [コード](https://github.com/ryo-i/front-end-getting-sterted) / [プレビュー](https://ryo-i.github.io/front-end-getting-sterted/dest/)
 * Webコーディング スターターキット: [コード](https://github.com/ryo-i/web-coding-getting-sterted) / [プレビュー](https://ryo-i.github.io/web-coding-getting-sterted/)
+
+## 小説投稿サイト（React + Rails）
+
+- Conovel（参画）：[コード](https://github.com/Conovel) / プレビュー
+
+## バックエンド学習
+
+- PostgreSQLで学ぶSQL：[コード](https://github.com/ryo-i/sql-practice)
+- Railsチュートリアル Sampleアプリ： [コード](https://github.com/ryo-i/rails_sample_appp) / プレビュー
+- Railsチュートリアル Toyアプリ： [コード](https://github.com/ryo-i/rails_toy_appp) / プレビュー
+- Railsチュートリアル Helloアプリ (local版)： [コード](https://github.com/ryo-i/rails_hello_app) / プレビュー
+- Railsチュートリアル Helloアプリ (codespaces版)： [コード](https://github.com/ryo-i/hello_app) / プレビュー
+- 20分ではじめるRuby: [コード](https://github.com/ryo-i/get-started-with-ruby-in-20-minutes) / プレビュー
 
 ## わたしの原点
 * ポートフォリオ(2014): [コード](https://github.com/ryo-i/i-ryo_portfolio-2014) / [プレビュー](https://ryo-i.github.io/i-ryo_portfolio-2014/)

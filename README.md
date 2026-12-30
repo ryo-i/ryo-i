@@ -9,7 +9,6 @@
 
 # いま作っているもの
 
-- シンセジェネレーター: [コード](https://github.com/ryo-i/synth-generator) / [プレビュー](https://synth-generator.vercel.app/)
 - next-three-js-test: [コード](https://github.com/ryo-i/next-three-js-test) / [プレビュー](https://next-three-js-test.vercel.app/)
 - 大戦国・年表（リニューアル版）：[コード](https://github.com/ryo-i/dai-sengoku-nenpyo-2) / プレビュー
 
@@ -25,11 +24,13 @@
 
 - Dodecahedron： [コード](https://github.com/ryo-i/next-three-js-test/blob/main/components/Inner_069.tsx) / [プレビュー](https://next-three-js-test.vercel.app/test/069)
 
-## 数学系アプリ
+## クリエイティブ系アプリ
 
 * 三角関数しらべMath: [コード](https://github.com/ryo-i/sankaku-kansu-shirabe-math) / [プレビュー](https://sankaku-kansu-shirabe-math.vercel.app/)
 
 ## 音楽系アプリ
+
+- シンセジェネレーター: [コード](https://github.com/ryo-i/synth-generator) / [プレビュー](https://synth-generator.vercel.app/)
 - コードプレイヤー: [コード](https://github.com/ryo-i/chord-player) / [プレビュー](https://chord-player.vercel.app)
 - スケールプレイヤー: [コード](https://github.com/ryo-i/scale-player) / [プレビュー](https://scale-player.vercel.app/)
 - コードプレイヤー: [コード](https://github.com/ryo-i/chord-player) / [プレビュー](https://chord-player.vercel.app)
